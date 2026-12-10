@@ -461,3 +461,79 @@
 | `gbzeitgeist` | Benefacprog Zeitgeist | Mercedes SLR McLaren 722 (spawns stock) | `VEH_RICH` |
 | `gbzero` | Grotti Zero | 80s Fiat Uno boxy budget econobox | `VEH_POOR`, `VEH_COUNTRYSIDE_ONROAD`, `VEH_SALT` |
 | `gbzr350` | Annis ZR350 | 90s Mazda RX-7 FD JDM sports coupe | `VEH_MID`, `VEH_FREEWAY` |
+
+---
+
+## Newer GTA Online DLC Vehicles Added (289 unique normal vehicles)
+
+Curated normal civilian, SUV, sedan, pickup, van, commercial, classic, sports, supercar, and motorcycle models from newer GTA Online updates (excluding weaponized, armored, Arena War, drift-preset, race-livery, and futuristic vehicles). Tested against `sv_enforceGameBuild 3889` (older builds safely skip newer models they don't include).
+
+| Popgroup | Base GTA | +Newer DLC | Gabz | Total Pool |
+|---|---:|---:|---:|---:|
+| `VEH_POOR` | 24 | +51 | 19 | **94** |
+| `VEH_MID` | 44 | +104 | 55 | **203** |
+| `VEH_RICH` | 32 | +115 | 56 | **203** |
+| `VEH_HAULAGE` | 16 | +9 | 5 | **30** |
+| `VEH_UTILITY` | 8 | +15 | 8 | **31** |
+| `VEH_FREEWAY` | 34 | +72 | 56 | **162** |
+| `VEH_LARGE_CITY` | 4 | +6 | 5 | **15** |
+| `VEH_COUNTRYSIDE_OFFROAD` | 16 | +34 | 8 | **58** |
+| `VEH_COUNTRYSIDE_ONROAD` | 20 | +54 | 22 | **96** |
+| `VEH_BIKES` | 12 | +27 | 0 | **39** |
+| `VEH_SALT` | 12 | +32 | 11 | **55** |
+| `VEH_LOST` | 1 | +10 | 0 | **11** |
+| `VEH_COUNTRYCOACH` | 1 | +2 | 0 | **3** |
+
+### `VEH_RICH` (+115 GTA DLC)
+`adder`, `astron`, `baller3`, `baller4`, `baller7`, `baller8`, `banshee3`, `bestiagts`, `buffalo4`, `buffalo5`, `casco`, `cavalcade3`, `champion`, `cheetah`, `cheetah2`, `cinquemila`, `cog55`, `cogcabrio`, `cognoscenti`, `comet5`, `comet6`, `comet7`, `coquette2`, `coquette4`, `coquette5`, `coquette6`, `corsita`, `cyclone`, `cypher`, `deity`, `dominator9`, `drafter`, `entity2`, `entity3`, `entityxf`, `envisage`, `feltzer3`, `fmj`, `furia`, `gp1`, `granger2`, `growler`, `gt500`, `ignus`, `infernus2`, `italigtb`, `italigto`, `italirsx`, `iwagen`, `jubilee`, `jugular`, `komoda`, `krieger`, `locust`, `lynx`, `mamba`, `monroe`, `neo`, `neon`, `nero`, `niobe`, `novak`, `omnisegt`, `osiris`, `panthere`, `paragon`, `paragon3`, `pariah`, `penetrator`, `pfister811`, `pipistrello`, `raiden`, `rapidgt3`, `rapidgt4`, `reaper`, `rebla`, `revolter`, `sc1`, `schafter3`, `schafter4`, `schlagen`, `sentinel5`, `seven70`, `sm722`, `specter`, `stafford`, `stinger`, `stingergt`, `stingertt`, `swinger`, `t20`, `tailgater2`, `tempesta`, `tenf`, `thrax`, `tigon`, `torero`, `torero2`, `toros`, `turismo2`, `turismo3`, `turismor`, `vacca`, `vectre`, `vigero2`, `vigero3`, `virtue`, `viseris`, `vstr`, `windsor`, `windsor2`, `xa21`, `xls`, `zeno`, `zentorno`
+
+### `VEH_MID` (+104 GTA DLC)
+`aleutian`, `asbo`, `asterope2`, `baller3`, `baller7`, `brioso`, `brioso2`, `buffalo2`, `buffalo4`, `buffalo5`, `calico`, `castigator`, `cavalcade3`, `chavosv6`, `cinquemila`, `clique`, `club`, `contender`, `coquette3`, `coureur`, `cypher`, `deviant`, `dominator10`, `dominator3`, `dominator7`, `dominator8`, `dominator9`, `dorado`, `drafter`, `dynasty`, `elegy2`, `ellie`, `euros`, `eurosx32`, `everon3`, `fr36`, `futo2`, `gauntlet3`, `gauntlet4`, `granger2`, `greenwood`, `hardy`, `impaler`, `impaler5`, `impaler6`, `issi3`, `issi8`, `iwagen`, `jester3`, `jester4`, `jugular`, `kanjo`, `kanjosj`, `komoda`, `kuruma`, `landstalker2`, `michelli`, `minimus`, `nebula`, `nightshade`, `paradise`, `penumbra2`, `postlude`, `previon`, `r300`, `raiden`, `rebla`, `remus`, `retinue`, `retinue2`, `rhinehart`, `rt3000`, `ruiner4`, `savestra`, `schafter3`, `seminole2`, `sentinel3`, `sentinel5`, `streiter`, `sugoi`, `sultan2`, `surfer3`, `tahoma`, `tailgater2`, `tampa`, `tampa4`, `tulip`, `tulip2`, `uranus`, `vamos`, `vectre`, `vigero2`, `vivanite`, `vorschlaghammer`, `vstr`, `warrener2`, `weevil`, `woodlander`, `xls`, `youga2`, `youga4`, `z190`, `zion3`, `zr350`
+
+### `VEH_POOR` (+51 GTA DLC)
+`asbo`, `asterope2`, `blade`, `brigham`, `brioso2`, `broadway`, `chavosv6`, `cheburek`, `chino`, `clique2`, `club`, `dorado`, `dukes3`, `dynasty`, `eudora`, `faction`, `fagaloa`, `futo2`, `greenwood`, `hardy`, `hermes`, `impaler`, `impaler5`, `impaler6`, `issi3`, `kanjo`, `kanjosj`, `l35`, `l352`, `minimus`, `moonbeam`, `nebula`, `paradise`, `postlude`, `previon`, `remus`, `seminole2`, `slamvan`, `tahoma`, `tulip`, `tulip2`, `uranus`, `vamos`, `virgo`, `vivanite`, `vorschlaghammer`, `warrener2`, `weevil`, `yosemite`, `yosemite1500`, `youga2`
+
+### `VEH_COUNTRYSIDE_ONROAD` (+54 GTA DLC)
+`aleutian`, `asterope2`, `boor`, `brigham`, `caracara2`, `castigator`, `cheburek`, `clique2`, `club`, `contender`, `dorado`, `dukes3`, `everon`, `everon3`, `fagaloa`, `granger2`, `greenwood`, `hardy`, `hellion`, `impaler`, `impaler6`, `issi3`, `journey2`, `kamacho`, `l35`, `l352`, `landstalker2`, `minimus`, `monstrociti`, `nebula`, `retinue`, `retinue2`, `rhinehart`, `riata`, `savestra`, `seminole2`, `streiter`, `surfer3`, `tahoma`, `terminus`, `tulip`, `uranus`, `vamos`, `vivanite`, `warrener2`, `weevil`, `woodlander`, `yosemite`, `yosemite1500`, `yosemite3`, `youga2`, `youga3`, `z190`, `zion3`
+
+### `VEH_COUNTRYSIDE_OFFROAD` (+34 GTA DLC)
+`bf400`, `bifta`, `bodhi2`, `boor`, `brawler`, `caracara2`, `castigator`, `contender`, `dorado`, `draugur`, `enduro`, `everon`, `everon3`, `freecrawler`, `hellion`, `issi8`, `kalahari`, `kamacho`, `l35`, `l352`, `manchez`, `manchez3`, `monstrociti`, `outlaw`, `ratel`, `riata`, `rumpo3`, `seminole2`, `terminus`, `vagrant`, `woodlander`, `yosemite1500`, `yosemite3`, `youga3`
+
+### `VEH_SALT` (+32 GTA DLC)
+`bf400`, `bifta`, `bodhi2`, `boor`, `caracara2`, `cheburek`, `dorado`, `dukes3`, `enduro`, `everon`, `fagaloa`, `hellion`, `journey2`, `kalahari`, `kamacho`, `l35`, `l352`, `manchez`, `ratbike`, `ratloader`, `ratloader2`, `riata`, `seminole2`, `slamvan`, `surfer3`, `tornado6`, `weevil`, `yosemite`, `yosemite1500`, `yosemite3`, `youga2`, `youga3`
+
+### `VEH_FREEWAY` (+72 GTA DLC)
+`aleutian`, `asterope2`, `astron`, `baller7`, `baller8`, `benson2`, `boxville4`, `boxville6`, `buffalo4`, `buffalo5`, `caracara2`, `castigator`, `cavalcade3`, `chavosv6`, `cinquemila`, `comet6`, `contender`, `coquette4`, `cypher`, `deity`, `dominator3`, `dominator9`, `dorado`, `drafter`, `everon`, `everon3`, `flatbed2`, `gauntlet4`, `granger2`, `guardian`, `hardy`, `impaler5`, `iwagen`, `jester4`, `journey2`, `jubilee`, `jugular`, `kamacho`, `komoda`, `l352`, `landstalker2`, `minimus`, `mule5`, `neon`, `niobe`, `novak`, `omnisegt`, `paragon`, `paragon3`, `raiden`, `rebla`, `rhinehart`, `rumpo3`, `schafter3`, `schafter4`, `schlagen`, `sentinel5`, `speedo5`, `surfer3`, `tailgater2`, `toros`, `towtruck3`, `towtruck4`, `vectre`, `vigero2`, `vivanite`, `vstr`, `woodlander`, `xls`, `yosemite1500`, `youga2`, `youga4`
+
+### `VEH_UTILITY` (+15 GTA DLC)
+`bison2`, `boxville`, `boxville4`, `boxville6`, `burrito4`, `flatbed2`, `guardian`, `l352`, `rumpo3`, `slamtruck`, `speedo5`, `towtruck3`, `towtruck4`, `youga4`, `youga5`
+
+### `VEH_LARGE_CITY` (+6 GTA DLC)
+`benson2`, `boxville4`, `boxville6`, `mule5`, `stockade`, `stockade4`
+
+### `VEH_HAULAGE` (+9 GTA DLC)
+`benson2`, `flatbed2`, `guardian`, `hauler2`, `mule5`, `phantom3`, `pounder2`, `towtruck3`, `towtruck4`
+
+### `VEH_BIKES` (+27 GTA DLC)
+`avarus`, `bf400`, `carbonrs`, `cliffhanger`, `daemon2`, `defiler`, `diablous`, `enduro`, `esskey`, `faggio`, `faggio3`, `fcr`, `gargoyle`, `hakuchou2`, `innovation`, `manchez`, `manchez3`, `nightblade`, `pizzaboy`, `powersurge`, `reever`, `shinobi`, `vindicator`, `vortex`, `wolfsbane`, `zombiea`, `zombieb`
+
+### `VEH_LOST` (+10 GTA DLC)
+`avarus`, `cliffhanger`, `daemon2`, `gargoyle`, `nightblade`, `ratbike`, `slamvan2`, `wolfsbane`, `zombiea`, `zombieb`
+
+### `VEH_COUNTRYCOACH` (+2 GTA DLC)
+`rentalbus`, `tourbus`
+
+---
+
+## Custom Popgroups & `popcycle.dat` Tuning
+
+Three custom vehicle pools were added to `popgroups.ymt` and scheduled across 32 SP zones in `popcycle.dat` (keeping every row's percentage sum identical to stock and leaving density caps untouched):
+
+| Custom Pool / Change | Zones Affected | Schedule Share |
+|---|---|---|
+| `VEH_BEACH` (31 models: 12 Gabz + 19 GTA) | Del Perro Beach/Prom, Pacific Bluffs Beach, Vespucci Beach/Prom/Pier/Canals/Town, Chumash | 15–20% coastal cruisers, convertibles, EV surfer vans & roadsters |
+| `VEH_TUNERS` (43 models: 18 Gabz + 25 GTA) | La Mesa, Cypress Flats, Little Seoul, Mirror Park, Vinewood, East/Downtown Vinewood, Hawick, Alta, Stadium, City Freeways | 10% day / 15% night (5% city freeways) |
+| `VEH_LOWRIDERS` (31 models: 6 Gabz + 25 GTA) | Davis, Chamberlain Hills, Rancho, Strawberry, South LS, Banning | 15% South LS lowriders & classic cruisers |
+| `SANDY_SHORES` rebalance | Sandy Shores | `VEH_SALT` 90% → 65% + `VEH_COUNTRYSIDE_ONROAD` 15% + `VEH_COUNTRYSIDE_OFFROAD` 10% |
+| `QUARRY` rebalance | Davis Quartz Quarry | `VEH_COUNTRYSIDE_OFFROAD` 100% → 80% + `VEH_HAULAGE` 20% |
+| City Taxi boost | Downtown LS, Pillbox, West Vinewood, Vinewood, Rockford Hills Shopping | Added `VEH_TAXI` 5% |

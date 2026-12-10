@@ -1,6 +1,6 @@
 # Gabz-Traffic
 
-Ambient traffic (`popgroups.ymt`) for Gabz Vehicles on FiveM.
+Ambient traffic (`popgroups.ymt` + `popcycle.dat`) for Gabz Vehicles **plus 289 newer GTA Online DLC civilian vehicles** on FiveM.
 
 ![Gabz-Traffic Spawn Map](docs/spawn-map.png)
 
@@ -23,7 +23,10 @@ FiveM's default `popcycle.dat` pulls ambient traffic from GTA V's singleplayer `
 | `VEH_HAULAGE` | Port of Los Santos (80%), Elysian Island (80%), La Puerta (20%), Stadium (15%), East LS & Freeways (10%) |
 | `VEH_UTILITY` | Cypress Flats (30%), La Mesa (30%), Murrieta Heights (30%), East Los Santos (30%), El Burro Heights (10%) |
 | `VEH_LARGE_CITY` | Citywide delivery / food-truck overlay across 48 urban districts + Paleto Bay (7–10%) |
-| `VEH_TAXI` | LSIA Airport (35%), Rancho & Strawberry (8%), Mirror Park, Richman, La Puerta, Stadium, Vinewood (5–7%) |
+| `VEH_TAXI` | LSIA Airport (35%), Downtown LS, Pillbox, Vinewood, Rockford Hills, Rancho, Strawberry, Mirror Park, Richman (5–8%) |
+| `VEH_BEACH` *(custom)* | Del Perro Beach/Prom, Pacific Bluffs Beach, Vespucci Beach/Canals, Chumash (15–20%) — convertibles, surfer vans & roadsters |
+| `VEH_TUNERS` *(custom)* | La Mesa, Cypress Flats, Little Seoul, Mirror Park, Vinewood, Hawick, Alta, Stadium, City Freeways (10% day / 15% night) |
+| `VEH_LOWRIDERS` *(custom)* | Davis, Chamberlain Hills, Rancho, Strawberry, South LS, Banning (15%) — South LS classics & lowriders |
 
 ## Installation
 
@@ -34,7 +37,8 @@ ensure [gbveh]
 ensure Gabz-Traffic
 ```
 
-2. Restart the server (or reconnect clients after ensuring the resource, as `DLC_POP_GROUPS` is loaded on client join).
+2. Restart the server (or reconnect clients after ensuring the resource, as `DLC_POP_GROUPS` and `POPSCHED_FILE` are loaded on client join).
+3. *(Optional)* If your server already runs a separate custom `popcycle.dat`, comment out `data_file 'POPSCHED_FILE' 'popcycle.dat'` in `fxmanifest.lua` so only one resource overrides it.
 
 ## License
 
